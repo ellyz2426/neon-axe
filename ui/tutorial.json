@@ -1,0 +1,349 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "element",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "HOW TO PLAY"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Controls"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "VR: Point controller and press trigger to throw. Browser: Aim with mouse, click to throw."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Scoring"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Bullseye: 50 pts. Inner ring: 30 pts. Double ring: 20 pts. Outer ring: 10 pts."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Game Modes"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Classic: Clear targets with limited throws. Speed: Hit as many as possible in 60s. Precision: Bullseyes only. Zen: Unlimited throws, relax and practice."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Tips"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Axes arc downward - aim slightly high for distant targets. Moving targets follow a sine pattern - time your throws."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-11"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "GOT IT"
+            ],
+            "properties": {
+              "name": "btn-tut-back",
+              "class": "back-btn"
+            },
+            "dataUid": "uid-12"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "flexDirection": "column",
+        "alignItems": "center",
+        "padding": "24",
+        "gap": "14",
+        "backgroundColor": "rgba(0, 8, 20, 0.92)",
+        "borderRadius": 16,
+        "borderColor": "#0088ff",
+        "borderWidth": "2"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "24",
+        "color": "#00ccff"
+      }
+    },
+    "section": {
+      "content": {
+        "fontSize": "16",
+        "color": "#ffcc00"
+      }
+    },
+    "text": {
+      "content": {
+        "fontSize": "13",
+        "color": "#88bbdd",
+        "width": "260"
+      }
+    },
+    "back-btn": {
+      "content": {
+        "fontSize": "16",
+        "color": "#00ffcc",
+        "backgroundColor": "rgba(0, 40, 80, 0.8)",
+        "padding": "10",
+        "borderRadius": 8,
+        "borderColor": "#006688",
+        "borderWidth": "1",
+        "width": "180",
+        "textAlign": "center"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 49,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 10
+      }
+    },
+    "section": {
+      "start": {
+        "line": 16,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 12
+      }
+    },
+    "text": {
+      "start": {
+        "line": 20,
+        "column": 4
+      },
+      "end": {
+        "line": 20,
+        "column": 9
+      }
+    },
+    "back-btn": {
+      "start": {
+        "line": 25,
+        "column": 4
+      },
+      "end": {
+        "line": 25,
+        "column": 13
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 37,
+        "column": 2
+      },
+      "end": {
+        "line": 48,
+        "column": 12
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 38,
+        "column": 4
+      },
+      "end": {
+        "line": 38,
+        "column": 42
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 39,
+        "column": 4
+      },
+      "end": {
+        "line": 39,
+        "column": 41
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 40,
+        "column": 4
+      },
+      "end": {
+        "line": 40,
+        "column": 119
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 41,
+        "column": 4
+      },
+      "end": {
+        "line": 41,
+        "column": 40
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 42,
+        "column": 4
+      },
+      "end": {
+        "line": 42,
+        "column": 108
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 43,
+        "column": 4
+      },
+      "end": {
+        "line": 43,
+        "column": 43
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 44,
+        "column": 4
+      },
+      "end": {
+        "line": 44,
+        "column": 182
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 45,
+        "column": 4
+      },
+      "end": {
+        "line": 45,
+        "column": 37
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 46,
+        "column": 4
+      },
+      "end": {
+        "line": 46,
+        "column": 145
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 47,
+        "column": 4
+      },
+      "end": {
+        "line": 47,
+        "column": 60
+      }
+    }
+  }
+}

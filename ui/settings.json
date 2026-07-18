@@ -1,0 +1,422 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "element",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "SETTINGS"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "element",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "-"
+                ],
+                "properties": {
+                  "name": "btn-vol-down",
+                  "class": "btn"
+                },
+                "dataUid": "uid-5"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Volume: 70%"
+                ],
+                "properties": {
+                  "name": "txt-vol",
+                  "class": "setting"
+                },
+                "dataUid": "uid-6"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "+"
+                ],
+                "properties": {
+                  "name": "btn-vol-up",
+                  "class": "btn"
+                },
+                "dataUid": "uid-7"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "element",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "-"
+                ],
+                "properties": {
+                  "name": "btn-sens-down",
+                  "class": "btn"
+                },
+                "dataUid": "uid-9"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Sensitivity: 1.0x"
+                ],
+                "properties": {
+                  "name": "txt-sens",
+                  "class": "setting"
+                },
+                "dataUid": "uid-10"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "+"
+                ],
+                "properties": {
+                  "name": "btn-sens-up",
+                  "class": "btn"
+                },
+                "dataUid": "uid-11"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Trails: ON"
+                ],
+                "properties": {
+                  "name": "txt-trails",
+                  "style": {
+                    "fontSize": "16",
+                    "color": "#00ffcc"
+                  }
+                },
+                "dataUid": "uid-13"
+              }
+            ],
+            "properties": {
+              "name": "btn-trails",
+              "class": "back-btn"
+            },
+            "dataUid": "uid-12"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "BACK"
+            ],
+            "properties": {
+              "name": "btn-settings-back",
+              "class": "back-btn"
+            },
+            "dataUid": "uid-14"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "flexDirection": "column",
+        "alignItems": "center",
+        "padding": "24",
+        "gap": "14",
+        "backgroundColor": "rgba(0, 8, 20, 0.92)",
+        "borderRadius": 16,
+        "borderColor": "#0088ff",
+        "borderWidth": "2"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "24",
+        "color": "#00ccff"
+      }
+    },
+    "setting": {
+      "content": {
+        "fontSize": "16",
+        "color": "#88bbdd"
+      }
+    },
+    "btn": {
+      "content": {
+        "fontSize": "16",
+        "color": "#00ffcc",
+        "backgroundColor": "rgba(0, 40, 80, 0.8)",
+        "padding": "8",
+        "borderRadius": 6,
+        "borderColor": "#006688",
+        "borderWidth": "1",
+        "width": "60",
+        "textAlign": "center"
+      }
+    },
+    "row": {
+      "content": {
+        "flexDirection": "row",
+        "alignItems": "center",
+        "gap": "10"
+      }
+    },
+    "back-btn": {
+      "content": {
+        "fontSize": "16",
+        "color": "#00ffcc",
+        "backgroundColor": "rgba(0, 40, 80, 0.8)",
+        "padding": "10",
+        "borderRadius": 8,
+        "borderColor": "#006688",
+        "borderWidth": "1",
+        "width": "180",
+        "textAlign": "center"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 63,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 10
+      }
+    },
+    "setting": {
+      "start": {
+        "line": 16,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 12
+      }
+    },
+    "btn": {
+      "start": {
+        "line": 20,
+        "column": 4
+      },
+      "end": {
+        "line": 20,
+        "column": 8
+      }
+    },
+    "row": {
+      "start": {
+        "line": 31,
+        "column": 4
+      },
+      "end": {
+        "line": 31,
+        "column": 8
+      }
+    },
+    "back-btn": {
+      "start": {
+        "line": 36,
+        "column": 4
+      },
+      "end": {
+        "line": 36,
+        "column": 13
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 48,
+        "column": 2
+      },
+      "end": {
+        "line": 62,
+        "column": 12
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 49,
+        "column": 4
+      },
+      "end": {
+        "line": 49,
+        "column": 39
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 50,
+        "column": 4
+      },
+      "end": {
+        "line": 54,
+        "column": 14
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 51,
+        "column": 6
+      },
+      "end": {
+        "line": 51,
+        "column": 52
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 52,
+        "column": 6
+      },
+      "end": {
+        "line": 52,
+        "column": 61
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 53,
+        "column": 6
+      },
+      "end": {
+        "line": 53,
+        "column": 50
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 55,
+        "column": 4
+      },
+      "end": {
+        "line": 59,
+        "column": 14
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 56,
+        "column": 6
+      },
+      "end": {
+        "line": 56,
+        "column": 53
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 57,
+        "column": 6
+      },
+      "end": {
+        "line": 57,
+        "column": 68
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 58,
+        "column": 6
+      },
+      "end": {
+        "line": 58,
+        "column": 51
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 60,
+        "column": 4
+      },
+      "end": {
+        "line": 60,
+        "column": 131
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 60,
+        "column": 45
+      },
+      "end": {
+        "line": 60,
+        "column": 124
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 61,
+        "column": 4
+      },
+      "end": {
+        "line": 61,
+        "column": 63
+      }
+    }
+  }
+}
