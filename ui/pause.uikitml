@@ -1,0 +1,39 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 24;
+      gap: 16;
+      background-color: rgba(0, 8, 20, 0.92);
+      border-radius: 16;
+      border-color: #ff8800;
+      border-width: 2;
+    }
+    .title {
+      font-size: 28;
+      color: #ff8800;
+    }
+    .msg {
+      font-size: 16;
+      color: #88bbdd;
+    }
+    .btn {
+      font-size: 18;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 12;
+      border-radius: 8;
+      border-color: #006688;
+      border-width: 1;
+      width: 200;
+      text-align: center;
+    }
+  </style>
+  <element class="root">
+    <text class="title">PAUSED</text>
+    <text class="msg">Game paused</text>
+    <text name="btn-resume" class="btn">RESUME</text>
+    <text name="btn-pause-menu" class="btn">QUIT TO MENU</text>
+  </element>
+</panel>

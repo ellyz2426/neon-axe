@@ -1,0 +1,415 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "element",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "ROUND COMPLETE"
+            ],
+            "properties": {
+              "name": "txt-res-title",
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "* * *"
+            ],
+            "properties": {
+              "name": "txt-res-stars",
+              "class": "stars"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Score: 0"
+            ],
+            "properties": {
+              "name": "txt-res-score",
+              "class": "score"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Best: 0"
+            ],
+            "properties": {
+              "name": "txt-res-best",
+              "class": "stat"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Targets: 0/0"
+            ],
+            "properties": {
+              "name": "txt-res-hits",
+              "class": "stat"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Bullseyes: 0"
+            ],
+            "properties": {
+              "name": "txt-res-bullseyes",
+              "class": "stat"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Throws: 0"
+            ],
+            "properties": {
+              "name": "txt-res-throws",
+              "class": "stat"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "element",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "NEXT"
+                ],
+                "properties": {
+                  "name": "btn-next",
+                  "class": "btn",
+                  "style": {
+                    "width": "130"
+                  }
+                },
+                "dataUid": "uid-11"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "RETRY"
+                ],
+                "properties": {
+                  "name": "btn-retry",
+                  "class": "btn",
+                  "style": {
+                    "width": "130"
+                  }
+                },
+                "dataUid": "uid-12"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "MENU"
+            ],
+            "properties": {
+              "name": "btn-menu",
+              "class": "btn"
+            },
+            "dataUid": "uid-13"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "flexDirection": "column",
+        "alignItems": "center",
+        "padding": "24",
+        "gap": "12",
+        "backgroundColor": "rgba(0, 8, 20, 0.92)",
+        "borderRadius": 16,
+        "borderColor": "#0088ff",
+        "borderWidth": "2"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "28",
+        "color": "#00ccff"
+      }
+    },
+    "score": {
+      "content": {
+        "fontSize": "24",
+        "color": "#00ff88"
+      }
+    },
+    "stat": {
+      "content": {
+        "fontSize": "16",
+        "color": "#88bbdd"
+      }
+    },
+    "stars": {
+      "content": {
+        "fontSize": "22",
+        "color": "#ffcc00"
+      }
+    },
+    "btn": {
+      "content": {
+        "fontSize": "18",
+        "color": "#00ffcc",
+        "backgroundColor": "rgba(0, 40, 80, 0.8)",
+        "padding": "10",
+        "borderRadius": 8,
+        "borderColor": "#006688",
+        "borderWidth": "1",
+        "width": "200",
+        "textAlign": "center"
+      }
+    },
+    "row": {
+      "content": {
+        "flexDirection": "row",
+        "gap": "12"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 58,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 10
+      }
+    },
+    "score": {
+      "start": {
+        "line": 16,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 10
+      }
+    },
+    "stat": {
+      "start": {
+        "line": 20,
+        "column": 4
+      },
+      "end": {
+        "line": 20,
+        "column": 9
+      }
+    },
+    "stars": {
+      "start": {
+        "line": 24,
+        "column": 4
+      },
+      "end": {
+        "line": 24,
+        "column": 10
+      }
+    },
+    "btn": {
+      "start": {
+        "line": 28,
+        "column": 4
+      },
+      "end": {
+        "line": 28,
+        "column": 8
+      }
+    },
+    "row": {
+      "start": {
+        "line": 39,
+        "column": 4
+      },
+      "end": {
+        "line": 39,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 44,
+        "column": 2
+      },
+      "end": {
+        "line": 57,
+        "column": 12
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 45,
+        "column": 4
+      },
+      "end": {
+        "line": 45,
+        "column": 66
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 46,
+        "column": 4
+      },
+      "end": {
+        "line": 46,
+        "column": 57
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 47,
+        "column": 4
+      },
+      "end": {
+        "line": 47,
+        "column": 60
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 48,
+        "column": 4
+      },
+      "end": {
+        "line": 48,
+        "column": 57
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 49,
+        "column": 4
+      },
+      "end": {
+        "line": 49,
+        "column": 62
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 50,
+        "column": 4
+      },
+      "end": {
+        "line": 50,
+        "column": 67
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 51,
+        "column": 4
+      },
+      "end": {
+        "line": 51,
+        "column": 61
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 52,
+        "column": 4
+      },
+      "end": {
+        "line": 55,
+        "column": 14
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 53,
+        "column": 6
+      },
+      "end": {
+        "line": 53,
+        "column": 70
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 54,
+        "column": 6
+      },
+      "end": {
+        "line": 54,
+        "column": 72
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 56,
+        "column": 4
+      },
+      "end": {
+        "line": 56,
+        "column": 49
+      }
+    }
+  }
+}

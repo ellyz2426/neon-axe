@@ -1,0 +1,59 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 24;
+      gap: 12;
+      background-color: rgba(0, 8, 20, 0.92);
+      border-radius: 16;
+      border-color: #0088ff;
+      border-width: 2;
+    }
+    .title {
+      font-size: 28;
+      color: #00ccff;
+    }
+    .score {
+      font-size: 24;
+      color: #00ff88;
+    }
+    .stat {
+      font-size: 16;
+      color: #88bbdd;
+    }
+    .stars {
+      font-size: 22;
+      color: #ffcc00;
+    }
+    .btn {
+      font-size: 18;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 10;
+      border-radius: 8;
+      border-color: #006688;
+      border-width: 1;
+      width: 200;
+      text-align: center;
+    }
+    .row {
+      flex-direction: row;
+      gap: 12;
+    }
+  </style>
+  <element class="root">
+    <text name="txt-res-title" class="title">ROUND COMPLETE</text>
+    <text name="txt-res-stars" class="stars">* * *</text>
+    <text name="txt-res-score" class="score">Score: 0</text>
+    <text name="txt-res-best" class="stat">Best: 0</text>
+    <text name="txt-res-hits" class="stat">Targets: 0/0</text>
+    <text name="txt-res-bullseyes" class="stat">Bullseyes: 0</text>
+    <text name="txt-res-throws" class="stat">Throws: 0</text>
+    <element class="row">
+      <text name="btn-next" class="btn" style="width: 130">NEXT</text>
+      <text name="btn-retry" class="btn" style="width: 130">RETRY</text>
+    </element>
+    <text name="btn-menu" class="btn">MENU</text>
+  </element>
+</panel>

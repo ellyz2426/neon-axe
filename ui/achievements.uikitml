@@ -1,0 +1,76 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 20;
+      gap: 6;
+      background-color: rgba(0, 8, 20, 0.92);
+      border-radius: 16;
+      border-color: #0088ff;
+      border-width: 2;
+    }
+    .title {
+      font-size: 24;
+      color: #ffcc00;
+    }
+    .count {
+      font-size: 14;
+      color: #88bbdd;
+    }
+    .ach-row {
+      flex-direction: row;
+      gap: 8;
+      width: 280;
+      padding: 4;
+      border-bottom-color: rgba(0, 68, 102, 0.3);
+      border-bottom-width: 1;
+    }
+    .ach-name {
+      font-size: 12;
+      color: #00ffcc;
+      width: 120;
+    }
+    .ach-desc {
+      font-size: 11;
+      color: #4488aa;
+      width: 150;
+    }
+    .back-btn {
+      font-size: 16;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 10;
+      border-radius: 8;
+      border-color: #006688;
+      border-width: 1;
+      width: 180;
+      text-align: center;
+    }
+  </style>
+  <element class="root">
+    <text class="title">ACHIEVEMENTS</text>
+    <text name="txt-ach-count" class="count">0 / 20</text>
+    <element class="ach-row"><text name="ach-name-0" class="ach-name">???</text><text name="ach-desc-0" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-1" class="ach-name">???</text><text name="ach-desc-1" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-2" class="ach-name">???</text><text name="ach-desc-2" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-3" class="ach-name">???</text><text name="ach-desc-3" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-4" class="ach-name">???</text><text name="ach-desc-4" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-5" class="ach-name">???</text><text name="ach-desc-5" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-6" class="ach-name">???</text><text name="ach-desc-6" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-7" class="ach-name">???</text><text name="ach-desc-7" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-8" class="ach-name">???</text><text name="ach-desc-8" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-9" class="ach-name">???</text><text name="ach-desc-9" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-10" class="ach-name">???</text><text name="ach-desc-10" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-11" class="ach-name">???</text><text name="ach-desc-11" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-12" class="ach-name">???</text><text name="ach-desc-12" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-13" class="ach-name">???</text><text name="ach-desc-13" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-14" class="ach-name">???</text><text name="ach-desc-14" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-15" class="ach-name">???</text><text name="ach-desc-15" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-16" class="ach-name">???</text><text name="ach-desc-16" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-17" class="ach-name">???</text><text name="ach-desc-17" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-18" class="ach-name">???</text><text name="ach-desc-18" class="ach-desc">Locked</text></element>
+    <element class="ach-row"><text name="ach-name-19" class="ach-name">???</text><text name="ach-desc-19" class="ach-desc">Locked</text></element>
+    <text name="btn-ach-back" class="back-btn">BACK</text>
+  </element>
+</panel>

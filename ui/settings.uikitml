@@ -1,0 +1,64 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 24;
+      gap: 14;
+      background-color: rgba(0, 8, 20, 0.92);
+      border-radius: 16;
+      border-color: #0088ff;
+      border-width: 2;
+    }
+    .title {
+      font-size: 24;
+      color: #00ccff;
+    }
+    .setting {
+      font-size: 16;
+      color: #88bbdd;
+    }
+    .btn {
+      font-size: 16;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 8;
+      border-radius: 6;
+      border-color: #006688;
+      border-width: 1;
+      width: 60;
+      text-align: center;
+    }
+    .row {
+      flex-direction: row;
+      align-items: center;
+      gap: 10;
+    }
+    .back-btn {
+      font-size: 16;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 10;
+      border-radius: 8;
+      border-color: #006688;
+      border-width: 1;
+      width: 180;
+      text-align: center;
+    }
+  </style>
+  <element class="root">
+    <text class="title">SETTINGS</text>
+    <element class="row">
+      <text name="btn-vol-down" class="btn">-</text>
+      <text name="txt-vol" class="setting">Volume: 70%</text>
+      <text name="btn-vol-up" class="btn">+</text>
+    </element>
+    <element class="row">
+      <text name="btn-sens-down" class="btn">-</text>
+      <text name="txt-sens" class="setting">Sensitivity: 1.0x</text>
+      <text name="btn-sens-up" class="btn">+</text>
+    </element>
+    <text name="btn-trails" class="back-btn"><text name="txt-trails" style="font-size: 16; color: #00ffcc">Trails: ON</text></text>
+    <text name="btn-settings-back" class="back-btn">BACK</text>
+  </element>
+</panel>

@@ -1,0 +1,50 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 24;
+      gap: 14;
+      background-color: rgba(0, 8, 20, 0.92);
+      border-radius: 16;
+      border-color: #0088ff;
+      border-width: 2;
+    }
+    .title {
+      font-size: 24;
+      color: #00ccff;
+    }
+    .section {
+      font-size: 16;
+      color: #ffcc00;
+    }
+    .text {
+      font-size: 13;
+      color: #88bbdd;
+      width: 260;
+    }
+    .back-btn {
+      font-size: 16;
+      color: #00ffcc;
+      background-color: rgba(0, 40, 80, 0.8);
+      padding: 10;
+      border-radius: 8;
+      border-color: #006688;
+      border-width: 1;
+      width: 180;
+      text-align: center;
+    }
+  </style>
+  <element class="root">
+    <text class="title">HOW TO PLAY</text>
+    <text class="section">Controls</text>
+    <text class="text">VR: Point controller and press trigger to throw. Browser: Aim with mouse, click to throw.</text>
+    <text class="section">Scoring</text>
+    <text class="text">Bullseye: 50 pts. Inner ring: 30 pts. Double ring: 20 pts. Outer ring: 10 pts.</text>
+    <text class="section">Game Modes</text>
+    <text class="text">Classic: Clear targets with limited throws. Speed: Hit as many as possible in 60s. Precision: Bullseyes only. Zen: Unlimited throws, relax and practice.</text>
+    <text class="section">Tips</text>
+    <text class="text">Axes arc downward - aim slightly high for distant targets. Moving targets follow a sine pattern - time your throws.</text>
+    <text name="btn-tut-back" class="back-btn">GOT IT</text>
+  </element>
+</panel>
